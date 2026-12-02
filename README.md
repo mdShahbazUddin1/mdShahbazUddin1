@@ -1,49 +1,95 @@
-<h1 align="center">Hi there👋, I'm Shahbaz Uddin</h1>
-<h4 align="start">As a MERN Stack Developer, I love building cool stuff for the web using MongoDB, Express.js, React, and Node.js. It's not just a job; it's my passion. I enjoy solving problems and making things that people can use. Working at a company that values great products would be a dream come true because I want to keep learning and making awesome things on the web.</h4>
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/54/e3/7d/54e37d8074ebcde1d96c77d7b2a7f310.gif" alt="mdshahbazuddin1" />
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mdshahbazuddin1&label=Profile%20views&color=0e75b6&style=flat" alt="mdshahbazuddin1" /> </p>
+# Hey, I'm Shahbaz Uddin 👋
 
-- 🔭 I’m currently working on **Mern**
+### Full Stack Developer | AI Engineer | Machine Learning & Deep Learning
 
-- 🌱 Learning some exciting new things at the moment.
+I’m a Full Stack Developer with 3+ years of experience designing and developing scalable web applications, intelligent systems, and AI-powered products.
 
-- 👯 Interested in teaming up on projects that align with my strengths.
+I specialize in building end-to-end applications using React, Next.js, Node.js, Python, and modern database technologies. My experience includes developing AI-driven platforms, integrating Large Language Models (LLMs), implementing Retrieval-Augmented Generation (RAG) pipelines, and building data-driven solutions.
 
-- 🤝 Seeking assistance with both code issues and personal growth.
+I enjoy working at the intersection of software engineering and artificial intelligence — transforming complex ideas into reliable, scalable, and intelligent products.
 
-- 💬 Feel free to ask about topics I'm familiar with.
+---
 
-- ⚡ Working with me guarantees a fun and productive experience.
+### ⚡ Core Expertise
 
-- 💬 Ask me about **anything either I'll recall or I'll learn**
-  
-## 🌐 Socials: [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-shahbaz-uddin-480604265/)
+- **Full Stack Engineering:** Architecting scalable applications, modular backend systems, responsive interfaces, and RESTful APIs.
+- **AI Engineering:** LLM integration, prompt engineering, RAG architectures, AI agents, structured AI outputs, and intelligent automation.
+- **Machine Learning:** Data preprocessing, feature engineering, exploratory data analysis, statistical analysis, model training, evaluation, and predictive analytics.
+- **Deep Learning:** Artificial neural networks (ANN), CNN, RNN, backpropagation, activation functions, optimization algorithms, and model evaluation.
+- **Backend & System Design:** Authentication, RBAC, asynchronous processing, real-time communication, caching, and background job processing.
+- **Data Engineering:** Data extraction, transformation, cleaning, validation, and processing pipelines.
 
- My Portfolio : *[mdShahbazUddin1.github.io](https://mdShahbazUddin1.github.io/)*
- 
-- 📫 How to reach me **jackayron5@gmail.com**
+---
 
-- ⚡ Fun fact **I think I am funny**
+### 💻 Technology Stack
 
-<!-- <h3 align="left">Connect with me:</h3> -->
-<p align="left">
-</p>
+**Programming Languages**
 
-<h3 align="left">Languages and Tools:</h3>
-<p>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3" />
-    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="javascript" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs" />
-    <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="expressjs" />
-    <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="mongodb" />
-    <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="postman" />
-    <img src="https://img.shields.io/badge/Git-f44d27?style=for-the-badge&logo=git&logoColor=white" alt="git" />
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="reactjs" />
-    <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="redux" />
-    <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="material-ui" />
-    <img src="https://img.shields.io/badge/Chakra%20UI-3bc7bd?style=for-the-badge&logo=chakraui&logoColor=white" alt="chakra-ui" />
-    <img src="https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white" alt="styled-components" />
-</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frontend Engineering**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Backend Engineering & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Artificial Intelligence & LLM Engineering**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**Machine Learning & Deep Learning**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Tools, Cloud & DevOps**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+### 🚀 Engineering Focus
+
+- AI-powered SaaS platforms and intelligent application workflows.
+- LLM orchestration, prompt engineering, and RAG-based systems.
+- Scalable REST API development and backend architecture.
+- Real-time applications using WebSockets and event-driven systems.
+- Data processing, statistical analysis, and predictive modeling.
+- Neural network architectures and deep learning applications.
+
+---
+
+### 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-shahbaz-uddin-480604265/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mdShahbazUddin1.github.io/)
+
+[![Gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jackayron5@gmail.com)
+
+---
+
+**Building scalable software. Engineering intelligent systems. Turning ideas into products.**
